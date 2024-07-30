@@ -34,12 +34,7 @@
    ~/dotfiles/setup/copy.sh
    ```
 
-6. **Install Plugins**  
-   ```sh
-   ~/dotfiles/plugins.sh
-   ```
-
-7. **Select Wallpaper**  
+6. **Select Wallpaper**  
    ```sh
    python ~/dotfiles/hypr/scripts/wallpaper.py -I /path/to/image
    ```
