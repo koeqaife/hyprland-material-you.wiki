@@ -10,7 +10,7 @@
    cd dotfiles
    ```
 
-2. **Install Packages and `yay`**  
+2. **Install Packages and `yay`** (arch!!)  
    ```sh
    ./install.sh packages
    ```
