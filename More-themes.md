@@ -1,5 +1,3 @@
-# Themes
-
 ## Telegram Theme
 
 *Coming soon!*
