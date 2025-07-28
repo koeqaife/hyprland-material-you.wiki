@@ -1,1 +1,1 @@
-Welcome to the hyprland-material-you wiki!
+Welcome to the HyprYou wiki!
