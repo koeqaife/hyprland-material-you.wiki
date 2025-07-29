@@ -4,7 +4,7 @@
 
 1. Enabled theme generation
 
-   * Open settings (Ctrl+D or from sidebar)
+   * Open settings (Super+D or from sidebar)
 
    * Enable telegram generation in **Configs** page
 
