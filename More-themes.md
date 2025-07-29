@@ -39,7 +39,7 @@ This theme is very simple and can be applied to clients like Vencord, Equibop, B
 2. Link the theme file to your quickCss by running this command in the terminal:
 
    ```bash
-   ln -f ~/.cache/hypryou/colors/material-discord.scss /path/to/quickCss
+   ln -f ~/.cache/hypryou/colors/compiled/material-discord.css /path/to/quickCss
    ```
 
    Replace `/path/to/quickCss` with the actual path to your client’s quickCss file.
