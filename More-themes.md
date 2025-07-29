@@ -1,6 +1,26 @@
 ## Telegram Theme
 
-*Coming soon!*
+### How to Apply
+
+1. Enabled theme generation
+
+   * Open settings (Ctrl+D or from sidebar)
+
+   * Enable telegram generation in **Configs** page
+
+2. Apply theme
+
+   * Go to your telegram client (Can be materialgram, telegram desktop, etc.)
+
+   * Open settings and go to **Chat Settings**
+
+   * Press on three dots (it's next to close button)
+
+   * You will see **Create new theme** there, press it
+
+   * In the opened dialog press on **Import existing theme**
+
+   * Theme usually is located at `~/.cache/hypryou/colors/theme.tdesktop-theme`
 
 ---
 
