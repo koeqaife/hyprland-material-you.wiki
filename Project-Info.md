@@ -23,6 +23,7 @@ Let's start with description. HyprYou is a DE (desktop environment) for Linux. S
 - Easy installation. Compared to v1 that I made 1 year ago, now it's really easy to install it. Cause now it's on level of DE and not on "default" rice
 - Good code quality. I was really working on it, I was using `flake8` and `mypy`. I was also using dbus specifications as they had to be.
 - Working menu in tray! It was really hard cause there isn't any `dbusmenu` implementation in gtk4, so I have to make my own parser dbusmenun -> Gio.Menu -> Gtk.Popover
+- The same design everywhere! Discord, telegram, terminal, gtk, dialogs, whole UI, it's everything in Material 3 design!
 
 ## Installation
 I highly recommend using pre-build packages on [Releases](https://github.com/koeqaife/hyprland-material-you/releases) page  
