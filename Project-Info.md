@@ -32,4 +32,4 @@ Use `pacman -U` for installing packages
 - `hypryou-greeter` is config from greetd (Display Manger, like SDDM or GDM)
 - `hypryou-utils` is replacement of `hyprland-qutils` so hyprland dialogs will be in gtk style and not qt
 
-> for manual installation or compiling go check README
+> for manual installation or compiling go check [README.md](https://github.com/koeqaife/hyprland-material-you/blob/v2/README.md)
