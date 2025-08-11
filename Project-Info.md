@@ -21,7 +21,8 @@ Let's start with description. HyprYou is a DE (desktop environment) for Linux. S
 - Cool audio mixer, you can change volume of each app or mic. It also shows you on bar when any apps are using your mic btw
 - Notifications and player on lockscreen, that's something really rare on pc's world. I also made that notifications from discord, telegram, whatsapp and others are hidden
 - Easy installation. Compared to v1 that I made 1 year ago, now it's really easy to install it. Cause now it's on level of DE and not on "default" rice
-- Good code quality. I was really working on it, I was using `flake8` and `mypy`
+- Good code quality. I was really working on it, I was using `flake8` and `mypy`. I was also using dbus specifications as they had to be.
+- Working menu in tray! It was really hard cause there isn't any `dbusmenu` implementation in gtk4, so I have to make my own parser dbusmenun -> Gio.Menu -> Gtk.Popover
 
 ## Installation
 I highly recommend using pre-build packages on [Releases](https://github.com/koeqaife/hyprland-material-you/releases) page  
