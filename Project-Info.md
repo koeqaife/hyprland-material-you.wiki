@@ -35,6 +35,9 @@ Let's start with description. HyprYou is a DE (desktop environment) for Linux. S
 I highly recommend using pre-build packages on [Releases](https://github.com/koeqaife/hyprland-material-you/releases) page  
 Use `pacman -U` for installing packages
 
+> [!TIP]
+> If you have an error like "cannot resolve dependency" you should install packages that are named there with `yay` or any other AUR helpers.
+
 - `hypryou` is the main DE file
 - `hypryou-greeter` is config from greetd (Display Manger, like SDDM or GDM)
 - `hypryou-utils` is replacement of `hyprland-qutils` so hyprland dialogs will be in gtk style and not qt
