@@ -1,4 +1,4 @@
-## Directories
+# Directories
 
 * **Original templates** -> /usr/share/hypryou/templates
 * **Custom templates** -> ~/.config/hypryou/templates
