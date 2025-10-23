@@ -5,7 +5,7 @@
 
 > [!TIP]
 > You can copy templates from **original** to **custom** with the same file name and it will replace the original template  
-> But be careful with that, if you skip any `<post:...>` or `<mark:...>` tags from original template you can break something
+> But be careful with that, if you skip any `<post:...>` tag from original template you can break something
 
 # Tags
 > If <tag> doesn't correspond to any of these, it will be skipped and not deleted/replaced (means you can use it in HTML/XML)
