@@ -21,7 +21,7 @@
 * **Post action** -> `<post:actionName>`, does action **after** template was generetaed, change actionName to one of these:
   * `compile_scss` -> compile scss to css, use `<post:compile_scss.fileName> and change fileName to whatever you want (normal filename please). Compiled result will be in `~/.cache/hypryou/colors/compiled`
   * `mark` -> Marks file for automatic post actions, use `<post:mark.markName>` and change markName to one existing, there's a list of what every does (now only one thing, but maybe later more will be added):
-    * `telegram`: Generated file will be used to generate telegram theme on path `~/.cache/hypryou/colors/theme.tdesktop-theme`
+    * `telegram`: Generated file will be used to generate telegram theme on path ~/.cache/hypryou/colors/theme.tdesktop-theme`
 
 * **If setting** -> `<setting.setting_name>`, change setting_name to the one you can see in `/usr/lib/hypryou/config.py`, only the on with "False" or "True". Will skip the file if setting is "False" (used for optimization)
 
