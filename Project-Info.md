@@ -32,14 +32,20 @@ Let's start with description. HyprYou is a DE (desktop environment) for Linux. S
 - Emoji picker just like on Android, that's pretty cool
 
 ## Installation
-I highly recommend using pre-build packages on [Releases](https://github.com/koeqaife/hyprland-material-you/releases) page  
-Use `pacman -U` for installing packages
 
 > [!TIP]
 > If you have an error like "cannot resolve dependency" you should install packages that are named there with `yay` or any other AUR helpers.  
 > For very new people to ArchLinux, check this: <https://itsfoss.com/install-yay-arch-linux/>  
 > Also if AUR is down (it happens sometimes) you can check for Chaotic AUR: <https://aur.chaotic.cx/>  
 > And if you have errors like `Config error in file /....` just try using `hyprctl reload`
+
+### Ways to install
+
+1. I highly recommend installing it from AUR, just `yay -S hypryou` or replace `yay` with any AUR helper you're using.
+2. The second I recommend using pre-build packages on [Releases](https://github.com/koeqaife/hyprland-material-you/releases) page  
+  Use `pacman -U` for installing packages
+
+### Packages:
 
 - `hypryou` is the main DE file
 - `hypryou-greeter` is config from greetd (Display Manger, like SDDM or GDM)
