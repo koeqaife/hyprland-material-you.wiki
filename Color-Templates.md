@@ -1,7 +1,10 @@
+You can check ready-made templates on our discord server!!
+
 # Directories
 
 * **Original templates** -> /usr/share/hypryou/templates
 * **Custom templates** -> ~/.config/hypryou/templates
+* **Generated templates** -> ~/.cache/hypryou/colors
 
 > [!TIP]
 > You can copy templates from **original** to **custom** with the same file name and it will replace the original template  
