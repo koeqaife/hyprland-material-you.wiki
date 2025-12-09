@@ -16,6 +16,7 @@ Let's start with description. HyprYou is a DE (desktop environment) for Linux. S
 - Good code quality. I was really working on it, I was using `flake8` and `mypy`. I was also using dbus specifications as they had to be.
 - Notifications and player on lockscreen, that's something really rare on pc's world. I also made that notifications from discord, telegram, whatsapp and others are hidden
 - Good search in App Launcher or Clipboard. It uses levenshtein distance so even if you search "Sgdtifp" it will find Spotify
+- Fully new UX for system tray, quick "Quit" button so you can kill the app without opening menu. And app names! That's what GNOME had to do instead of removing system tray completely haha.
 
 ## Other Features
 
@@ -27,7 +28,7 @@ Let's start with description. HyprYou is a DE (desktop environment) for Linux. S
 - Theme for GTK3/GTK4 adwaita apps, that's good
 - Cool audio mixer, you can change volume of each app or mic. It also shows you on bar when any apps are using your mic btw
 - Easy installation. Compared to v1 that I made 1 year ago, now it's really easy to install it. Cause now it's on level of DE and not on "default" rice
-- Working menu in tray! It was really hard cause there isn't any `dbusmenu` implementation in gtk4, so I have to make my own parser dbusmenun -> Gio.Menu -> Gtk.Popover
+- Working menu in tray! It was really hard cause there isn't any `dbusmenu` implementation in gtk4, so I have to make my own parser dbusmenu -> Gio.Menu -> Gtk.Popover
 - The same design everywhere! Discord, telegram, terminal, gtk, dialogs, whole UI, it's everything in Material 3 design!
 - Emoji picker just like on Android, that's pretty cool
 
