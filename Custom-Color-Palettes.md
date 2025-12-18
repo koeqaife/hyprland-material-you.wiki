@@ -4,7 +4,8 @@
 # How to use
 
 Create `colors.json` in `~/.config/hypryou` and it will override colors before generating color templates.  
-It's not dynamically generated! It just overrides colors in `~/.cache/hypryou/colors`
+It's not dynamically generated! It just overrides colors in `~/.cache/hypryou/colors`  
+After changing file use `hypryouctl reload_colors`
 
 # Format
 
