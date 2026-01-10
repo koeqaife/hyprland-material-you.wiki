@@ -1,6 +1,3 @@
-> [!WARNING]
-> It's not released yet! Wait for v2.2 to release
-
 # How to use
 
 Create `colors.json` in `~/.config/hypryou` and it will override colors before generating color templates.  
